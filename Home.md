@@ -55,29 +55,3 @@
 [메뉴구조도 (사이트맵)](https://www.notion.so/10db6d84df3680139cd3ca6d8ddbe7b3?pvs=21)
 
 [SQL 문](https://www.notion.so/SQL-129b6d84df3680489a3af77f22777f2a?pvs=21)
-
-# Tool
-
----
-
-<aside>
-<img src="notion.png" alt="notion.png" width="40px" /> Notion
-
-</aside>
-
-<aside>
-<img src="icons8-%25EB%25B6%2588%25ED%2599%2594-%25EB%25A1%259C%25EA%25B3%25A0-48.png" alt="icons8-%25EB%25B6%2588%25ED%2599%2594-%25EB%25A1%259C%25EA%25B3%25A0-48.png" width="40px" /> Discord
-
-</aside>
-
-                          
-
-<aside>
-<img src="github.svg" alt="github.svg" width="40px" /> [github](https://github.com/Java-TeamProject/MISA)
-
-</aside>
-
-<aside>
-<img src="intellijidea.svg" alt="intellijidea.svg" width="40px" /> IntelliJ
-
-</aside>
