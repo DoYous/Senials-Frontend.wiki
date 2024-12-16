@@ -1,2 +1,7 @@
-Welcome to the Senials-Frontend wiki!
-[aea4c915-5505-4381-b452-f0d85ff809ca_Export-e04cb670-a774-408a-a901-d06e3c5e4b2a.zip](https://github.com/user-attachments/files/18148296/aea4c915-5505-4381-b452-f0d85ff809ca_Export-e04cb670-a774-408a-a901-d06e3c5e4b2a.zip)
+![icons8-%EB%B6%88%ED%99%94-%EB%A1%9C%EA%B3%A0-48](https://github.com/user-attachments/assets/982223ea-f5e7-4ee7-8912-396bbe238444)
+![intellijidea](https://github.com/user-attachments/assets/e6fb76cb-925f-401e-a01c-dc284b6a7f3c)
+![notion](https://github.com/user-attachments/assets/94b34574-e728-4137-86e2-9ff95373598e)
+[캡스톤디자인 05d78756acdc4eac923bc17536ed6cc2.md](https://github.com/user-attachments/files/18148305/05d78756acdc4eac923bc17536ed6cc2.md)
+[팀원 역할 703a28c85aa84900b026ad22a5a068aa.csv](https://github.com/user-attachments/files/18148306/703a28c85aa84900b026ad22a5a068aa.csv)
+[팀원 역할 703a28c85aa84900b026ad22a5a068aa_all.csv](https://github.com/user-attachments/files/18148309/703a28c85aa84900b026ad22a5a068aa_all.csv)
+![github](https://github.com/user-attachments/assets/8eeb6fec-e2f9-49bf-be4f-7016126a228b)
